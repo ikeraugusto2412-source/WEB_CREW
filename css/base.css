@@ -3,6 +3,7 @@
    Lo enlazan TODAS las páginas, antes que layout.css y el CSS de cada página.
    1. Variables  2. Reset  3. Tipografía  4. Accesibilidad  5. Estructura
    6. Botones  7. Tarjetas  8. Etiquetas  9. Formularios  10. Iconos
+   11. Tablas  12. Migas de pan
    Breakpoints de toda la web (mobile first): 768px y 1024px
    ========================================================================== */
 
@@ -391,6 +392,55 @@ a:hover { color: var(--crew-ink); }
 .icon--cerrar    { --c: 5; --r: 1; }
 .icon--ayuda     { --c: 6; --r: 1; }
 .icon--subir     { --c: 7; --r: 1; }
+
+/* 11. Tablas -------------------------------------------------------------------------------
+   La tabla va dentro de .table-wrap: en móvil se desplaza la tabla, no la página.
+   <section class="table-wrap" aria-label="Mis eventos" tabindex="0"><table class="table">...  */
+.table-wrap {
+  overflow-x: auto;
+  border: 2px solid var(--crew-line);
+  border-radius: var(--radius);
+  background-color: var(--crew-surface);
+}
+
+.table {
+  width: 100%;
+  min-width: 34rem;
+  border-collapse: collapse;
+}
+
+.table caption {
+  padding: 0.75rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: 0.75rem;
+  border-top: 2px solid var(--crew-line);
+  text-align: left;
+}
+
+.table thead th {
+  background-color: var(--crew-blue);
+  color: var(--crew-surface);
+}
+
+/* 12. Migas de pan --------------------------------------------------------------------------
+   <nav aria-label="Migas de pan"><ol class="breadcrumb"><li>...</li></ol></nav>              */
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  padding-block: var(--gap);
+}
+
+.breadcrumb li + li::before {
+  content: "/" / "";
+  margin-right: 0.5rem;
+  color: var(--crew-ink-soft);
+}
 
 /* Tablet ------------------------------------------------------------------------------------ */
 @media (min-width: 768px) {
