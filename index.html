@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CREW · Conciertos, música en directo y artes escénicas</title>
+  <meta name="description" content="CREW reúne conciertos, música en directo y artes escénicas para gente de 14 a 30 años.">
+  <link rel="icon" href="img/iconos/logo-cara.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <!-- Cuando se fusionen #3 y #4, enlazar aquí css/layout.css -->
+  <link rel="stylesheet" href="css/inicio.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- PROVISIONAL: sustituir por la cabecera de la issue #3 -->
+  <header class="tmp-header">
+    <div class="container">
+      <a class="tmp-logo" href="index.html">crew <img src="img/iconos/logo-cara.svg" width="24" height="24" alt=""></a>
+      <nav aria-label="Principal">
+        <ul class="tmp-nav">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="eventos.html">Eventos</a></li>
+          <li><a href="login.html">Entrar</a></li>
+          <li><a href="registro-usuario.html">Registrarse</a></li>
+          <li><a href="perfil-usuario.html">Mi perfil</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- FIN PROVISIONAL #3 -->
+
+  <main id="contenido">
+    <div class="container">
+
+      <section class="hero" aria-labelledby="titulo">
+        <div class="hero__text">
+          <h1 id="titulo" lang="en">The sound of <mark>(you)</mark>th.</h1>
+          <p>Conciertos, música en directo y artes escénicas para gente de 14 a 30. Encuentra plan, guarda tu sitio y entra.</p>
+        </div>
+        <img class="hero__art" src="img/inicio/formas.svg" width="400" height="280" alt="Composición de una estrella rosa, una estrella roja y una barra amarilla">
+      </section>
+
+      <!-- Buscador solo visual: lleva a la agenda, sin validar ni filtrar -->
+      <form class="search" action="eventos.html" aria-label="Buscar eventos">
+        <div class="field">
+          <label for="ciudad">Ciudad</label>
+          <select id="ciudad" name="ciudad">
+            <option>Barcelona</option>
+            <option>Bilbao</option>
+            <option>Madrid</option>
+            <option>Sevilla</option>
+            <option>València</option>
+            <option>Zaragoza</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="desde">Desde el día</label>
+          <input id="desde" name="desde" type="date">
+        </div>
+        <div class="field">
+          <label for="categoria">Categoría</label>
+          <select id="categoria" name="categoria">
+            <option>Todas</option>
+            <option>Conciertos</option>
+            <option>Música en directo</option>
+            <option>Artes escénicas</option>
+          </select>
+        </div>
+        <button class="btn btn--yellow" type="submit">Descubre eventos</button>
+      </form>
+
+      <section class="section" aria-labelledby="destacados">
+        <div class="section__head section__head--link">
+          <div>
+            <h2 id="destacados">Eventos destacados</h2>
+            <p class="subtitle">Lo que más se está guardando esta semana.</p>
+          </div>
+          <a href="eventos.html">Ver todos los eventos</a>
+        </div>
+        <div class="grid grid--4">
+          <article class="card">
+            <figure class="card__media">
+              <img src="img/inicio/las-farolas.svg" width="400" height="300" alt="Cartel amarillo con una gran estrella roja">
+              <figcaption>Las Farolas</figcaption>
+            </figure>
+            <div class="card__body">
+              <h3>Las Farolas: gira Luz de Barrio</h3>
+              <p>Presentan disco nuevo con toda la banda y una sección de vientos invitada.</p>
+              <ul class="meta">
+                <li><span class="icon icon--agenda" aria-hidden="true"></span> <time datetime="2026-10-17T21:00">sáb, 17 oct, 21:00&nbsp;h</time></li>
+                <li><span class="icon icon--lugar" aria-hidden="true"></span> Sala Pez Volador, Barcelona</li>
+              </ul>
+              <ul class="tags">
+                <li class="tag">Conciertos</li>
+                <li class="tag tag--outline">+16</li>
+              </ul>
+              <p class="price">18,00 €</p>
+              <a class="btn" href="evento-1.html">Ver evento<span class="sr-only">: Las Farolas</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure class="card__media">
+              <img src="img/inicio/noche-newfoundtalent.svg" width="400" height="300" alt="Cartel rosa con una gran estrella azul">
+              <figcaption>Noche newfound talent</figcaption>
+            </figure>
+            <div class="card__body">
+              <h3>Noche newfoundtalent. vol. 7</h3>
+              <p>Dos artistas que empiezan, veinte minutos cada uno y micro abierto al final.</p>
+              <ul class="meta">
+                <li><span class="icon icon--agenda" aria-hidden="true"></span> <time datetime="2026-10-23T20:30">vie, 23 oct, 20:30&nbsp;h</time></li>
+                <li><span class="icon icon--lugar" aria-hidden="true"></span> El Altillo, Madrid</li>
+              </ul>
+              <ul class="tags">
+                <li class="tag">Música en directo</li>
+                <li class="tag tag--outline">+14</li>
+              </ul>
+              <p class="price">9,00 €</p>
+              <a class="btn" href="evento-2.html">Ver evento<span class="sr-only">: Noche newfound talent</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure class="card__media">
+              <img src="img/inicio/lo-que-pesa-el-aire.svg" width="400" height="300" alt="Cartel verde con una gran estrella azul">
+              <figcaption>Lo que pesa el aire</figcaption>
+            </figure>
+            <div class="card__body">
+              <h3>Papel Mojado: Lo que pesa el aire</h3>
+              <p>Una hora de teatro físico con objetos de cartón. Sin texto, para todos los públicos.</p>
+              <ul class="meta">
+                <li><span class="icon icon--agenda" aria-hidden="true"></span> <time datetime="2026-10-24T19:00">sáb, 24 oct, 19:00&nbsp;h</time></li>
+                <li><span class="icon icon--lugar" aria-hidden="true"></span> Teatro de la Estación Norte, Zaragoza</li>
+              </ul>
+              <ul class="tags">
+                <li class="tag">Artes escénicas</li>
+                <li class="tag tag--outline">Todos</li>
+              </ul>
+              <p class="price">14,00 €</p>
+              <a class="btn" href="evento-3.html">Ver evento<span class="sr-only">: Lo que pesa el aire</span></a>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure class="card__media card__media--dark">
+              <img src="img/inicio/bruma-club.svg" width="400" height="300" alt="Cartel azul con una gran estrella rosa">
+              <figcaption>Bruma Club</figcaption>
+            </figure>
+            <div class="card__body">
+              <h3>Bruma Club: sesión de madrugada</h3>
+              <p>Cinco horas de sesión continua. Guardarropa incluido en la entrada.</p>
+              <ul class="meta">
+                <li><span class="icon icon--agenda" aria-hidden="true"></span> <time datetime="2026-10-31T23:30">sáb, 31 oct, 23:30&nbsp;h</time></li>
+                <li><span class="icon icon--lugar" aria-hidden="true"></span> Nave 9, Madrid</li>
+              </ul>
+              <ul class="tags">
+                <li class="tag">Conciertos</li>
+                <li class="tag tag--outline">+18</li>
+              </ul>
+              <p class="price">22,00 €</p>
+              <a class="btn" href="evento-4.html">Ver evento<span class="sr-only">: Bruma Club</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="plan">
+        <div class="section__head">
+          <h2 id="plan">Elige tu plan</h2>
+        </div>
+        <ul class="plans">
+          <li>
+            <a class="plan plan--yellow" href="eventos.html">
+              <span class="icon icon--l icon--solid icon--musica" aria-hidden="true"></span>
+              <strong>Conciertos</strong>
+              <span>Bandas y sesiones en salas de tu ciudad.</span>
+            </a>
+          </li>
+          <li>
+            <a class="plan plan--pink" href="eventos.html">
+              <span class="icon icon--l icon--solid icon--teatro" aria-hidden="true"></span>
+              <strong>Artes escénicas</strong>
+              <span>Teatro, danza e improvisación.</span>
+            </a>
+          </li>
+          <li>
+            <a class="plan plan--green" href="eventos.html">
+              <span class="icon icon--l icon--solid icon--micro" aria-hidden="true"></span>
+              <strong>Música en directo</strong>
+              <span>Acústicos, micros abiertos y nuevo talento.</span>
+            </a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="section" aria-labelledby="cerca">
+        <div class="section__head">
+          <h2 id="cerca">Cerca de ti</h2>
+          <p class="subtitle">Próximos planes en Barcelona.</p>
+        </div>
+        <div class="near-list">
+          <article class="near">
+            <img class="near__img" src="img/inicio/las-farolas.svg" width="400" height="300" alt="Cartel amarillo con una gran estrella roja">
+            <div class="near__body">
+              <h3><a href="evento-1.html">Las Farolas: gira Luz de Barrio</a></h3>
+              <ul class="meta">
+                <li><span class="icon icon--agenda" aria-hidden="true"></span> <time datetime="2026-10-17T21:00">sáb, 17 oct, 21:00&nbsp;h</time></li>
+                <li><span class="icon icon--lugar" aria-hidden="true"></span> Sala Pez Volador, Barcelona</li>
+              </ul>
+            </div>
+            <p class="price">18,00 €</p>
+          </article>
+
+          <article class="near">
+            <img class="near__img" src="img/inicio/batalla-trece-pies.svg" width="400" height="300" alt="Cartel rojo con una gran estrella amarilla">
+            <div class="near__body">
+              <h3><a href="eventos.html">Trece Pies: batalla de danza urbana</a></h3>
+              <ul class="meta">
+                <li><span class="icon icon--agenda" aria-hidden="true"></span> <time datetime="2026-11-07T18:00">sáb, 7 nov, 18:00&nbsp;h</time></li>
+                <li><span class="icon icon--lugar" aria-hidden="true"></span> Fábrica Lumen, Barcelona</li>
+              </ul>
+            </div>
+            <p class="price">12,00 €</p>
+          </article>
+
+          <article class="near">
+            <img class="near__img" src="img/inicio/cabaret-de-invierno.svg" width="400" height="300" alt="Cartel rosa con una gran estrella roja">
+            <div class="near__body">
+              <h3><a href="eventos.html">Cabaret de invierno</a></h3>
+              <ul class="meta">
+                <li><span class="icon icon--agenda" aria-hidden="true"></span> <time datetime="2027-01-16T20:30">sáb, 16 ene, 20:30&nbsp;h</time></li>
+                <li><span class="icon icon--lugar" aria-hidden="true"></span> Teatre del Raval Petit, Barcelona</li>
+              </ul>
+            </div>
+            <p class="price">17,00 €</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="join" aria-labelledby="unete">
+        <div>
+          <h2 id="unete">Únete a CREW</h2>
+          <p>Guarda tus eventos favoritos y ten las entradas siempre a mano.</p>
+        </div>
+        <div class="join__actions">
+          <a class="btn btn--yellow" href="registro-usuario.html">Regístrate</a>
+          <a class="join__link" href="registro-promotor.html">¿Organizas eventos? Regístrate como promotor</a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- PROVISIONAL: sustituir por el footer con mapa web de la issue #4 -->
+  <footer class="tmp-footer">
+    <div class="container">
+      <p>newfoundtalent. · CREW, 2026</p>
+    </div>
+  </footer>
+  <!-- FIN PROVISIONAL #4 -->
+</body>
+</html>
