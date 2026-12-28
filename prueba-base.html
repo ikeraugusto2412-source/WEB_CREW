@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prueba de base.css · CREW</title>
+  <link rel="stylesheet" href="css/base.css">
+</head>
+<body>
+  <!-- Página de muestra para el grupo: copiad de aquí. Se borra antes de entregar (#14). -->
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <main id="contenido" class="container">
+    <section class="section">
+      <h1>Título de página (h1)</h1>
+      <p class="subtitle">Subtítulo con la clase subtitle.</p>
+      <p>Un párrafo normal, en cursiva, con <a href="prueba-base.html">un enlace</a>.</p>
+    </section>
+
+    <section class="section">
+      <div class="section__head"><h2>Botones</h2></div>
+      <a class="btn" href="prueba-base.html">btn</a>
+      <a class="btn btn--secondary" href="prueba-base.html">btn--secondary</a>
+      <a class="btn btn--yellow" href="prueba-base.html">btn--yellow</a>
+    </section>
+
+    <section class="section">
+      <div class="section__head"><h2>Tarjetas en rejilla</h2></div>
+      <div class="grid">
+        <article class="card">
+          <figure class="card__media">
+            <img src="img/inicio/las-farolas.svg" width="400" height="300" alt="Cartel amarillo con una estrella roja">
+            <figcaption>Las Farolas</figcaption>
+          </figure>
+          <div class="card__body">
+            <h3>Con cartel de color</h3>
+            <p>Lleva figcaption encima del cartel.</p>
+            <ul class="meta">
+              <li><span class="icon icon--agenda" aria-hidden="true"></span> <time datetime="2026-10-17T21:00">sáb, 17 oct, 21:00 h</time></li>
+              <li><span class="icon icon--lugar" aria-hidden="true"></span> Sala Pez Volador, Barcelona</li>
+            </ul>
+            <ul class="tags"><li class="tag">Conciertos</li><li class="tag tag--outline">+16</li><li class="tag tag--green">En tu ciudad</li></ul>
+            <p class="price">18,00 €</p>
+            <a class="btn" href="prueba-base.html">Ver evento</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card__media">
+            <img src="img/inicio/bruma-club.svg" width="400" height="300" alt="Cartel azul con una estrella rosa">
+          </div>
+          <div class="card__body">
+            <h3>Con foto</h3>
+            <p>Con fotos no pongáis figcaption: el texto no se leería.</p>
+            <a class="btn" href="prueba-base.html">Más información</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__head"><h2>Formulario</h2></div>
+      <form class="form" action="prueba-base.html">
+        <fieldset>
+          <legend>Tus datos</legend>
+          <div class="field"><label for="nombre">Nombre</label><input id="nombre" name="nombre" type="text"></div>
+          <div class="field"><label for="ciudad">Ciudad</label><select id="ciudad" name="ciudad"><option>Barcelona</option><option>Madrid</option></select></div>
+          <label class="check"><input type="radio" name="tipo" value="usuario"> Usuario</label>
+          <label class="check"><input type="radio" name="tipo" value="promotor"> Promotor</label>
+        </fieldset>
+        <button class="btn" type="submit">Guardar cambios</button>
+      </form>
+    </section>
+
+    <section class="section">
+      <div class="section__head"><h2>Migas de pan</h2></div>
+      <nav aria-label="Migas de pan">
+        <ol class="breadcrumb">
+          <li><a href="prueba-base.html">Inicio</a></li>
+          <li><a href="prueba-base.html">Eventos</a></li>
+          <li aria-current="page">Las Farolas</li>
+        </ol>
+      </nav>
+    </section>
+
+    <section class="section">
+      <div class="section__head"><h2>Tabla</h2></div>
+      <section class="table-wrap" aria-label="Mis eventos" tabindex="0">
+        <table class="table">
+          <caption>Mis eventos</caption>
+          <thead>
+            <tr><th scope="col">Evento</th><th scope="col">Fecha</th><th scope="col">Estado</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Las Farolas</th><td>17 oct 2026</td><td><span class="tag tag--green">Publicado</span></td></tr>
+            <tr><th scope="row">Cabaret de invierno</th><td>16 ene 2027</td><td><span class="tag tag--outline">Borrador</span></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </section>
+
+    <section class="section">
+      <div class="section__head"><h2>Iconos</h2></div>
+      <ul class="tags">
+        <li><span class="icon icon--l icon--agenda" aria-hidden="true"></span> agenda</li>
+        <li><span class="icon icon--l icon--musica" aria-hidden="true"></span> musica</li>
+        <li><span class="icon icon--l icon--teatro" aria-hidden="true"></span> teatro</li>
+        <li><span class="icon icon--l icon--micro" aria-hidden="true"></span> micro</li>
+        <li><span class="icon icon--l icon--lugar" aria-hidden="true"></span> lugar</li>
+        <li><span class="icon icon--l icon--buscar" aria-hidden="true"></span> buscar</li>
+        <li><span class="icon icon--l icon--filtros" aria-hidden="true"></span> filtros</li>
+        <li><span class="icon icon--l icon--favorito" aria-hidden="true"></span> favorito</li>
+        <li><span class="icon icon--l icon--perfil" aria-hidden="true"></span> perfil</li>
+        <li><span class="icon icon--l icon--avisos" aria-hidden="true"></span> avisos</li>
+        <li><span class="icon icon--l icon--entrada" aria-hidden="true"></span> entrada</li>
+        <li><span class="icon icon--l icon--compartir" aria-hidden="true"></span> compartir</li>
+        <li><span class="icon icon--l icon--idioma" aria-hidden="true"></span> idioma</li>
+        <li><span class="icon icon--l icon--cerrar" aria-hidden="true"></span> cerrar</li>
+        <li><span class="icon icon--l icon--ayuda" aria-hidden="true"></span> ayuda</li>
+        <li><span class="icon icon--l icon--subir" aria-hidden="true"></span> subir</li>
+      </ul>
+      <p>Con icon--solid:</p>
+      <ul class="tags">
+        <li><span class="icon icon--l icon--solid icon--agenda" aria-hidden="true"></span> agenda</li>
+        <li><span class="icon icon--l icon--solid icon--musica" aria-hidden="true"></span> musica</li>
+        <li><span class="icon icon--l icon--solid icon--teatro" aria-hidden="true"></span> teatro</li>
+        <li><span class="icon icon--l icon--solid icon--micro" aria-hidden="true"></span> micro</li>
+        <li><span class="icon icon--l icon--solid icon--lugar" aria-hidden="true"></span> lugar</li>
+        <li><span class="icon icon--l icon--solid icon--buscar" aria-hidden="true"></span> buscar</li>
+        <li><span class="icon icon--l icon--solid icon--filtros" aria-hidden="true"></span> filtros</li>
+        <li><span class="icon icon--l icon--solid icon--favorito" aria-hidden="true"></span> favorito</li>
+        <li><span class="icon icon--l icon--solid icon--perfil" aria-hidden="true"></span> perfil</li>
+        <li><span class="icon icon--l icon--solid icon--avisos" aria-hidden="true"></span> avisos</li>
+        <li><span class="icon icon--l icon--solid icon--entrada" aria-hidden="true"></span> entrada</li>
+        <li><span class="icon icon--l icon--solid icon--compartir" aria-hidden="true"></span> compartir</li>
+        <li><span class="icon icon--l icon--solid icon--idioma" aria-hidden="true"></span> idioma</li>
+        <li><span class="icon icon--l icon--solid icon--cerrar" aria-hidden="true"></span> cerrar</li>
+        <li><span class="icon icon--l icon--solid icon--ayuda" aria-hidden="true"></span> ayuda</li>
+        <li><span class="icon icon--l icon--solid icon--subir" aria-hidden="true"></span> subir</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
